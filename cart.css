@@ -1,0 +1,43 @@
+/* .count{
+    outline: none;
+    border: none;
+    border-radius: 50%;
+    border: 1.5px solid black;
+    width: 20px;
+    margin: 0 10px;
+    font-size: large;
+}
+
+.cart_list{
+    margin: 25px 40px ;
+    border:2px black solid;
+    padding: 10px 50px;
+}
+.cart_list li{
+    margin: 15px 0;
+} */
+ .main{
+    position: relative;
+ }
+.cart_list li{
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.remove{
+    margin-left: 15px;
+    padding: 4px 8px;
+    background: crimson;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.total{
+    position: absolute;
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: 600;
+    top:80% ;
+}
